@@ -1,0 +1,170 @@
+body {
+  background:#e2cdcb;
+  font-family:Poppins, sans-serif
+}
+
+.card {
+  border-radius:12px
+}
+
+.category-select {
+  background-color: #F7EEED;    
+  max-width: 350px; 
+  transition: all 0.2s ease;
+}
+
+.category-select option:checked {
+  background-color: #e2cdcb;
+  color:white;
+  }
+
+.product-card {
+  transition: all 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  background-color: #f6f1ef;
+  transform: scale(1.03);
+}
+
+.product-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-card-title {
+  font-size: 1rem;
+  color: #4A2C1E;
+  margin-bottom: 2px;
+}
+
+.btn-primary {
+  background:#8B6341;
+  border:none
+}
+
+.btn-primary:hover {
+  background:#987454
+}
+
+.btn-success { 
+  background:#3F8240;
+  border:none
+}
+
+.btn-success:hover {
+  background:#5F9C3F
+}
+
+.btn-danger {
+  background:#BC3042;
+  border:none
+}
+
+.btn-danger:hover {
+  background:#E2435B
+}
+
+.btn-secondary {
+  background:#9C8F82;
+  border:none
+}
+
+.btn-secondary:hover {
+  background:#C4B6A6
+}
+
+.bg-title {
+  font-family: 'Times New Roman', Georgia, serif; 
+  color:#713F12;
+}
+
+.color-title {
+  color:#713F12;
+}
+
+.qty-input {
+  width: 60px;
+  height: 30px;
+  text-align: center;
+  padding: 0;
+  margin: 0 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+@media print {
+  body {
+    background: white !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .card {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  #reportArea {
+    margin-top: 20px;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    table-layout: auto !important;
+    font-size: 13px;
+  }
+
+  th, td {
+    border: 1px solid #333 !important;
+    padding: 6px 10px;
+    text-align: left;
+    vertical-align: top;
+    white-space: nowrap;
+  }
+
+  td:nth-child(4) {
+    white-space: normal;
+    width: 40%;
+  }
+
+  th {
+    background-color: #e2cdcb !important;
+    color: black !important;
+  }
+
+  tfoot th {
+    background-color: #e2cdcb !important;
+    color: black !important;
+    font-weight: bold;
+  }
+
+  @page {
+    margin: 20mm 10mm;
+  }
+
+  header.print-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  header.print-header h2 {
+    color: #8B6341 !important;
+    font-family: 'Times New Roman', serif;
+    margin-bottom: 5px;
+  }
+
+  header.print-header p {
+    font-size: 13px;
+    color: #444 !important;
+    margin: 0;
+  }
+}
